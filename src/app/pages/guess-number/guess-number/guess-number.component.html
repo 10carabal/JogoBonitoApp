@@ -1,0 +1,16 @@
+<h3>Welcome to the best game ever!</h3>
+
+<h5>{{instructions()}}</h5>
+
+<div *ngIf="attempts() > 0 && feedback !== `Congratulations! You've guessed the number!`">
+  <input type="number" pSize="small" [(ngModel)]="userGuess" />
+  <p-button iconPos="right"  icon="pi pi-play-circle" label="Guess Number" (click)="playGuess()" (onKeyDown)="playGuess()"></p-button>
+</div>
+
+<div *ngIf="feedback === `Congratulations! You've guessed the number!`">
+  <input type="number" [(ngModel)]="userGuess" />
+  <p-button iconPos="right"  icon="pi-replay" label="Hard Level Try"  (click)="level.set(2); startGame()" (onKeyDown)="level.set(2); startGame()"></p-button>
+</div>
+
+<p>{{feedback}}</p>
+<p-button iconPos="right"  icon="pi pi-replay" label="Play Again" (onClick)="level.set(1); startGame()" (onKeyDown)="level.set(1); startGame()"></p-button>
