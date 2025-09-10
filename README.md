@@ -1,59 +1,82 @@
 # JogoBonitoApp
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.0.2.
+Welcome to **JogoBonitoApp** – a modern Angular application designed for playful learning and interactive number guessing challenges. This project showcases clean architecture, best practices, and a fun UI to help you explore Angular development in a hands-on way.
 
-## Development server
+## 🚀 Features
+- Interactive number guessing game with multiple difficulty levels
+- Clean, modular Angular architecture
+- Modern UI powered by PrimeIcons and PrimeFlex
+- Easy to extend and customize for your own experiments
+- Ready-to-use code scaffolding and testing setup
 
-To start a local development server, run:
+## 🏁 Getting Started
+
+### Prerequisites
+- [Node.js](https://nodejs.org/) (v18+ recommended)
+- [Angular CLI](https://angular.dev/tools/cli) (v19+ recommended)
+
+### Installation
+Clone the repository and install dependencies:
+
+```bash
+npm install
+```
+
+### Development Server
+Start the local development server:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open your browser at [http://localhost:4200/](http://localhost:4200/) to play and develop. The app reloads automatically on code changes.
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 🛠️ Code Scaffolding
+Generate new components, directives, or pipes with Angular CLI:
 
 ```bash
-ng generate component component-name
+ng generate component my-component
+ng generate directive my-directive
+ng generate pipe my-pipe
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
+For more options, run:
 ```bash
 ng generate --help
 ```
 
-## Building
-
-To build the project run:
+## 📦 Building for Production
+Build the project for production:
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+The optimized build will be in the `dist/` directory.
 
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+## 🧪 Testing
+Run unit tests with Karma:
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+## 🕹️ Gameplay Overview
+- Choose your difficulty level (easy or hard)
+- Guess the secret number within limited attempts
+- Get instant feedback and try again!
 
-For end-to-end (e2e) testing, run:
+## 🤝 Contributing
+Pull requests and suggestions are welcome! Feel free to fork the repo and propose improvements, new features, or bug fixes.
 
-```bash
-ng e2e
-```
+## 📚 Resources
+- [Angular Documentation](https://angular.dev/docs)
+- [PrimeIcons](https://www.primefaces.org/primeicons/)
+- [PrimeFlex](https://www.primefaces.org/primeflex/)
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## License
+This project is licensed under the MIT License.
 
-## Additional Resources
+---
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+> **JogoBonitoApp** – Learn, play, and master Angular by building something beautiful!
